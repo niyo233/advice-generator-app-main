@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --primary-color: hsl(218, 23%, 16%);
+  --secondary-color: hsl(150, 100%, 66%);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: hsl(217, 19%, 24%);
+  color: #fff;
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 500px;
+}
+
+.advice-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: hsl(218, 23%, 16%);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 70px 20px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(47, 39, 39, 0.1);
+  gap: 20px;
+}
+
+.advice-id {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--secondary-color);
+  letter-spacing: 3px;
+}
+
+.advice-text {
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.dice-button {
+  background-color: var(--secondary-color);
+  border: none;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  bottom: -30px;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+}
+
+.dice-button:hover {
+  box-shadow: 0 0 20px var(--secondary-color);
+}
